@@ -84,8 +84,14 @@
 
 // ----------------------------------------------------------------
 
-let inp = prompt('Enter a Number');
-alert(inp);
+// let inp = prompt('Enter a Number');
+// alert(inp);
+
+
+let ab = '45';
+let cd = 45;
+console.log(ab == cd);
+console.log(ab === cd);
 
 
 
